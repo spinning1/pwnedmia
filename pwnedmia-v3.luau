@@ -1,3 +1,5 @@
+-- "As long as the Colosseum stands, Rome shall stand; when the Colosseum falls, Rome will fall; when Rome falls, the whole world will fall."
+
 local function _geniter(f, s, v)
 	if type(f) ~= "function" then
 		local mt = getmetatable(f)
